@@ -6,7 +6,7 @@ Welcome to the DynamicSemanticMapping wiki!
 * (Done, Lu) Implement Extra Information fusion, including color and semantics. Color fusion tested on [Stanford 2D-3D-Semantics Dataset (2D-3D-S)](http://buildingparser.stanford.edu/dataset.html).
 
    ![Area_1_office_1](https://raw.githubusercontent.com/ganlumomo/DynamicSemanticMapping/master/wiki_materials/snapshot_Area_1_office_1.jpg)
-
+   ![Area_1_conferenceRoom_2](https://raw.githubusercontent.com/ganlumomo/DynamicSemanticMapping/master/wiki_materials/snapshot_Area_1_conferenceRoom_2.jpg)
 
 
 
