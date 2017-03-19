@@ -1,4 +1,3 @@
-Welcome to the DynamicSemanticMapping wiki!
 # Milestones
 
 1. Data Preparation
