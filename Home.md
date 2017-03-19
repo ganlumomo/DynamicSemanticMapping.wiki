@@ -1,6 +1,13 @@
 Welcome to the DynamicSemanticMapping wiki!
 # Milestones
 
+### Data Preparation
+* (3/18) Choose a sequence of data with the most information and collect input information.
+_* (3/18) Develop the project base code to extract information from our data._
+_* (3/18) Define the data structures for our voxel-based 3D map presentation._
+### Implement Voxel Map on the CPU
+* (3/25) Decide voxel map representation and develop basic operators for map update.
+* (3/25) Visualize the voxel semantic map using OpenSceneGraph or PCL.
 
 # Weekly Progress
 
