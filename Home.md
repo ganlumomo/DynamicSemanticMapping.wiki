@@ -3,8 +3,7 @@ Welcome to the DynamicSemanticMapping wiki!
 
 ### Sunday, March 19 2017
 * (Done, Lu) Implement SemanticOcTree and basic functions.
-* (Done, Lu) Implement Extra Information fusion, including color and semantics.
-  Color fusion tested on [Stanford 2D-3D-Semantics Dataset (2D-3D-S)](http://buildingparser.stanford.edu/dataset.html)
+* (Done, Lu) Implement Extra Information fusion, including color and semantics. Color fusion tested on [Stanford 2D-3D-Semantics Dataset (2D-3D-S)](http://buildingparser.stanford.edu/dataset.html).
 
 
 
