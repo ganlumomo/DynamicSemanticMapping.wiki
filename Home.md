@@ -1,13 +1,25 @@
 Welcome to the DynamicSemanticMapping wiki!
 # Milestones
 
-### Data Preparation
+1. Data Preparation
 * (3/18) Choose a sequence of data with the most information and collect input information.
-_* (3/18) Develop the project base code to extract information from our data._
-_* (3/18) Define the data structures for our voxel-based 3D map presentation._
-### Implement Voxel Map on the CPU
-* (3/25) Decide voxel map representation and develop basic operators for map update.
-* (3/25) Visualize the voxel semantic map using OpenSceneGraph or PCL.
+* (Done) Develop the project base code to extract information from our data.
+* (Done) Define the data structures for our voxel-based 3D map presentation.
+2. Implement Voxel Map on the CPU
+* (Done) Decide voxel map representation and develop basic operators for map update.
+* (Done) Visualize the voxel semantic map using OpenSceneGraph or PCL.
+3. Implement Map Prediction
+* (3/25) History-based Transition: Propagate the belief from the previous frame with scene flow.
+* (4/1) Smoothing-based Transition: Apply smoothing model based on semantic distribution.
+4. Implement Measurement Update
+* (3/25) Update voxel occupancy by measurement.
+* (4/1) Update voxel semantics by measurement.
+5. Object Discovery and Post-processing (Optional)
+* (4/1) Generate object proposals from semantic maps.
+* (4/1) Enforce spatial consistency on the voxel map using CRF.
+6. Experiment Conduction and Work Summary
+* (4/5) Merge all pieces of work together and conduct experiments on the semantic map result.
+* (4/10) Write report and prepare presentation.
 
 # Weekly Progress
 
