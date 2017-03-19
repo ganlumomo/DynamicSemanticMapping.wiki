@@ -8,6 +8,7 @@ Welcome to the DynamicSemanticMapping wiki!
    ![Area_1_office_1](https://raw.githubusercontent.com/ganlumomo/DynamicSemanticMapping/master/wiki_materials/snapshot_Area_1_office_1.jpg)
    ![Area_1_conferenceRoom_2](https://raw.githubusercontent.com/ganlumomo/DynamicSemanticMapping/master/wiki_materials/snapshot_Area_1_conferenceRoom_2.jpg)
 
-
+* (Done, Lu) Implement Semantics fusion, and encode semantics into color for final visualization.
+* (Done, Lu) Test SemanticOcTree for five classes: chair, table, door, wall, board, works fine.
 
  
