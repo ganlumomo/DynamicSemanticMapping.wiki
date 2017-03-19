@@ -1,4 +1,7 @@
 Welcome to the DynamicSemanticMapping wiki!
+# Milestones
+
+
 # Weekly Progress
 
 ### Sunday, March 19 2017
