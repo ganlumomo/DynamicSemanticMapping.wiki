@@ -33,3 +33,8 @@
 * (Done, Lu) Test SemanticOcTree for five classes: chair, table, door, wall, board(celling), works fine.
   ![Area_1_conferenceRoom_1_five_classes](https://raw.githubusercontent.com/ganlumomo/DynamicSemanticMapping/master/wiki_materials/snapshot_Area_1_conferenceRoom_1_five_classes.jpg)
   ![Area_1_office1_five_classes](https://raw.githubusercontent.com/ganlumomo/DynamicSemanticMapping/master/wiki_materials/snapshot_Area_1_office1_five_classes.jpg)
+
+### Sunday, March 27 2017
+Weekly Discussion:
+<div>
+<img src="https://raw.githubusercontent.com/ganlumomo/DynamicSemanticMapping/master/wiki_materials/week2_discussion.jpg" width="600"></div>
